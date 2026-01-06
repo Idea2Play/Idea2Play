@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <title>Idea2Play</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Idea2Play</div>
+  <nav>
+    <a href="#acasa">Acasă</a>
+    <a href="#despre">Despre</a>
+    <a href="#creare">Creare joc</a>
+    <a href="#comanda">Plasare comandă</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="acasa" class="hero">
+  <h1>Transformă ideea ta într-un joc</h1>
+  <p>Idea2Play te ajută să creezi jocuri pornind de la o simplă idee.</p>
+</section>
+
+<section id="despre">
+  <h2>Despre Idea2Play</h2>
+  <p>
+    Idea2Play este o platformă creativă care combină imaginația cu inteligența artificială
+    pentru a transforma ideile în concepte reale de jocuri.
+  </p>
+</section>
+
+<section id="creare">
+  <h2>Creare joc cu AI</h2>
+  <div class="chat-container">
+    <div id="chat"></div>
+    <div class="chat-input">
+      <input type="text" id="userInput" placeholder="Descrie ideea jocului tău..." />
+      <button onclick="sendMessage()">Trimite</button>
+    </div>
+  </div>
+</section>
+
+<section id="comanda">
+  <h2>Plasare comandă</h2>
+  <form class="order-form">
+    <input type="text" placeholder="Nume" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Descrierea jocului dorit"></textarea>
+    <button type="submit">Trimite comanda</button>
+  </form>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: contact@idea2play.com</p>
+</section>
+
+<footer>
+  © 2026 Idea2Play. Toate drepturile rezervate.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
